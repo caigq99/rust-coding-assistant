@@ -1,0 +1,3 @@
+interface:
+  display_name: "Rust Coding Assistant"
+  short_description: "Write, fix, refactor, and scaffold Rust code."
